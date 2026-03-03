@@ -1,0 +1,143 @@
+<?php if (!defined('BASEPATH')) exit('No direct script access allowed');
+class mgpdmodel extends CI_Model {
+    function fnGetGPDInfo($VarGPD = '', $VarStatus = '', $VarId = '') {
+        //$this->db->select('id,gpdname,updatedby,status,datecreated,dateupdated'); // Select field
+        //$this->db->from(KN_MASTER_GARMENT_PART_DESC);
+
+        $this->db->select('b.*, u.subscriber_id');
+        $this->db->from(KN_MASTER_GARMENT_PART_DESC . ' AS b');
+        $this->db->join(KN_USERS . ' AS u', 'b.updatedby = u.id', 'left');
+        // if ($VarStatus <> '') {
+        //     $this->db->where_in('status', array($VarStatus));
+        // } else {
+        //     $this->db->where_in('status', array(1, 2));
+        // }
+        if ($VarId <> '') {
+            $ArrWhere['b.id'] = $VarId;
+        }
+        if ($VarGPD <> '') {
+            $ArrWhere['b.gpdname'] = trim($VarGPD);
+        }
+        if (@count($ArrWhere) >= 1) {
+            $this->db->where($ArrWhere);
+        }
+        $ArrResultList = $this->db->get()->result_array();
+        return $ArrResultList;
+    }
+    function fnCheckGPD($VarGPD = '', $VarId = '') {
+        $this->db->from(KN_MASTER_GARMENT_PART_DESC);
+       // $ArrWhere = array('status' => "1");
+        if ($VarId <> '') {
+            $this->db->where_not_in('id', array($VarId));
+        }
+        if ($VarGPD <> '') {
+            $ArrWhere['gpdname'] = trim($VarGPD);
+        }
+        $countAll = $this->db->where($ArrWhere)->count_all_results();
+        return $countAll;
+    }
+    function saveGPDInfo($ArrUpdateData) {
+        $VarId = $ArrUpdateData['id'];
+        if ($VarId == "") {
+            $ArrCheckExist = $this->fnGetGPDInfo($ArrUpdateData['gpdname'], 1);
+            if (empty($ArrCheckExist)) {
+                unset($ArrUpdateData['id']);
+                $this->db->insert(KN_MASTER_GARMENT_PART_DESC, $ArrUpdateData);
+                $VarId = $this->db->insert_id();
+                $ArrResult['errcode'] = 1;
+                $ArrResult['msg'] = '';
+                $ArrResult['id'] = $VarId;
+                $ArrResult['eid'] = urlencode(base64_encode($VarId));
+            } else {
+                $ArrResult['errcode'] = -1;
+                $ArrResult['msg'] = "This garment parts already exists";
+            }
+        } else {
+            $ArrCheckExist = $this->fnCheckGPD($ArrUpdateData['gpdname'], $VarId);
+            if (empty($ArrCheckExist)) {
+                if ($this->db->update(KN_MASTER_GARMENT_PART_DESC, $ArrUpdateData, array('id' => $VarId))) {
+                    $ArrResult['errcode'] = 1;
+                    $ArrResult['msg'] = '';
+                    $ArrResult['id'] = $VarId;
+                    $ArrResult['eid'] = urlencode(base64_encode($VarId));
+                } else {
+                    $ArrResult['errcode'] = -1;
+                    $ArrResult['msg'] = 'Invalid Data';
+                }
+            } else {
+                $ArrResult['errcode'] = -1;
+                $ArrResult['msg'] = "This garment parts already exists";
+            }
+        }
+        return $ArrResult;
+    }
+    function fnCountGPD($VarGPD = '', $VarStatus = '', $VarAfilter = '') {
+        $ArrUserLoggedInfo = fnGetUserLoggedInfo('1');
+        $ArrWhere = array();
+        if ($VarGPD <> '') {
+            $ArrWhere[] = "gn.gpdname like '%" . $VarGPD . "%'";
+        }
+        if ($VarStatus <> '') {
+            $ArrWhere[] = "gn.status=" . $VarStatus;
+        } else {
+            $ArrWhere[] = "gn.status in(1,2)";
+        }
+        if ($VarAfilter <> '') {
+            $ArrWhere[] = "gn.gpdname LIKE '" . $VarAfilter . "%'";
+        }
+        $VarWhere = '';
+        if (@$ArrWhere[0] <> '') {
+            $VarWhere = implode(" and ", $ArrWhere) . " AND gn.companyid = " . $ArrUserLoggedInfo['companyid'];;
+        }
+        $VarSqlGPD = "SELECT count(1) as trec  FROM " . KN_MASTER_GARMENT_PART_DESC . " AS gn LEFT JOIN " . KN_USERS . " AS u ON gn.updatedby = u.id WHERE " . $VarWhere;
+        $ObjRows = $this->db->query($VarSqlGPD)->row();
+        return $ObjRows->trec;
+    }
+    function fnListGPD($VarGPD = '', $VarStatus = '', $VarLimit = 10, $offset = 0, $VarSortBy, $VarSortOrder, $VarAfilter = '',$subscriberidd,$masterid_sub_id) {
+        $ArrUserLoggedInfo = fnGetUserLoggedInfo('1');
+        $VarSortOrder = ($VarSortOrder == 'desc') ? 'desc' : 'asc';
+        $VarSortCols = array("1" => 'gn.gpdname', '2' => 'gn.status', '3' => 'u.contactname', '4' => 'gn.dateupdated');
+        $VarSortBy = (in_array($VarSortBy, $VarSortCols)) ? $VarSortBy : 'gn.dateupdated';
+        $VarLimitInfo = $VarLimit;
+        if ($offset >= 1) {
+            $VarLimitInfo = $offset . "," . $VarLimit;
+        }
+        $ArrWhere = array();
+        if ($VarGPD <> '') {
+            $ArrWhere[] = "gn.gpdname like '%" . $VarGPD . "%'";
+        }
+         if ($subscriberidd != '' && $masterid_sub_id != '') {
+            $ArrWhere[] = "u.subscriber_id IN ('$subscriberidd', '$masterid_sub_id')";
+          }
+        if ($VarAfilter <> '') {
+            $ArrWhere[] = "gn.gpdname LIKE '" . $VarAfilter . "%'";
+        }
+        if ($VarStatus <> '') {
+            $ArrWhere[] = "gn.status=" . $VarStatus;
+        } else {
+            $ArrWhere[] = "gn.status in(1,2)";
+        }
+        $VarWhere = '';
+        if (@$ArrWhere[0] <> '') {
+            $VarWhere = implode(" and ", $ArrWhere) . " AND gn.companyid = " . $ArrUserLoggedInfo['companyid'];
+        }
+        // removed from below query . " limit " . $VarLimitInfo
+        $VarSqlGPD = "SELECT gn.id,gn.gpdname,u.subscriber_id,u.subscriber_id,u.contactname,gn.datecreated,gn.dateupdated,gn.status,username FROM " . KN_MASTER_GARMENT_PART_DESC . " AS gn LEFT JOIN " . KN_USERS . " AS u ON gn.updatedby = u.id WHERE " . $VarWhere . " order by " . $VarSortBy . " " . $VarSortOrder;
+        $ObjResult = $this->db->query($VarSqlGPD);
+        return $ObjResult;
+    }
+
+     function master_admin_loginid() {
+        $this->db->select('proforma_id,subscriber_id')->from(KN_SUBSCRIBERLIST);
+        $this->db->where('master_admin_statuss', '1');
+        return $this->db->get()->result();
+    }
+    function fnChangeComStat($checkboxids, $optvalue) {
+        $Arrids = json_decode($checkboxids, true);
+        $this->db->where_in('id', $Arrids);
+        if ($this->db->update(KN_MASTER_GARMENT_PART_DESC, array('status' => $optvalue))) {
+            return true;
+        }
+        return false;
+    }
+}

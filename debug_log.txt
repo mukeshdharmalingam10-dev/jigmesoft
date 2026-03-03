@@ -1,0 +1,761 @@
+Array
+(
+    [0] => jpg
+    [1] => jpeg
+    [2] => png
+    [3] => gif
+    [4] => bmp
+    [5] => pdf
+    [6] => PDF
+    [7] => doc
+    [8] => docx
+    [9] => xls
+    [10] => xlsx
+    [11] => txt
+    [12] => zip
+    [13] => rar
+)
+Data for BOM 2: Array
+(
+    [0] => Array
+        (
+            [bom_2_req_id] => 102
+            [enquiry_id] => 219
+            [bom_article_id] => 0
+            [po_enq_ref] => PO-1
+            [combo] => COMBO-1
+            [component] => TOP
+            [color] => RED
+            [spec_code] => ;SSC-1
+            [item_desc] => Barcode Tag
+            [blend] => 100
+            [content] => Cotton
+            [material] => 2 Ply.
+            [garment_size] => L
+            [appr_item_code] => BT-1
+            [appr_item_col_code] => BLUE
+            [size_dim] => 3*5
+            [uom] => Nos.
+            [itemized_qty] => 250
+            [bom_intake] => 1.00000
+            [req_bom_qty] => 250
+            [requirement_uom] => Nos.
+            [flag] => 1
+            [log] => 2025-08-20 16:33:11
+            [calc_bom_qty] => 500
+        )
+
+    [1] => Array
+        (
+            [bom_2_req_id] => 104
+            [enquiry_id] => 219
+            [bom_article_id] => 0
+            [po_enq_ref] => PO-1
+            [combo] => COMBO-1
+            [component] => TOP
+            [color] => RED
+            [spec_code] => ;SSC-1
+            [item_desc] => Carton Box
+            [blend] => 100
+            [content] => Cotton
+            [material] => 2 Ply.
+            [garment_size] => XXL
+            [appr_item_code] => CB-1
+            [appr_item_col_code] => RED
+            [size_dim] => 7*2
+            [uom] => Nos.
+            [itemized_qty] => 250
+            [bom_intake] => 1.00000
+            [req_bom_qty] => 250
+            [requirement_uom] => Nos.
+            [flag] => 1
+            [log] => 2025-08-20 16:33:11
+            [calc_bom_qty] => 500
+        )
+
+    [2] => Array
+        (
+            [bom_2_req_id] => 103
+            [enquiry_id] => 219
+            [bom_article_id] => 0
+            [po_enq_ref] => PO-1
+            [combo] => COMBO-1
+            [component] => TOP
+            [color] => RED
+            [spec_code] => ;SSC-1
+            [item_desc] => Poly Bag
+            [blend] => 100
+            [content] => Cotton
+            [material] => 2 Ply.
+            [garment_size] => XL
+            [appr_item_code] => PB-1
+            [appr_item_col_code] => GREEN
+            [size_dim] => 5*6
+            [uom] => Nos.
+            [itemized_qty] => 250
+            [bom_intake] => 1.00000
+            [req_bom_qty] => 250
+            [requirement_uom] => Nos.
+            [flag] => 1
+            [log] => 2025-08-20 16:33:11
+            [calc_bom_qty] => 500
+        )
+
+    [3] => Array
+        (
+            [bom_2_req_id] => 105
+            [enquiry_id] => 219
+            [bom_article_id] => 0
+            [po_enq_ref] => PO-1
+            [combo] => COMBO-1
+            [component] => TOP
+            [color] => RED
+            [spec_code] => ;SSC-1
+            [item_desc] => Price Tag
+            [blend] => 100
+            [content] => Cotton
+            [material] => 3 Ply.
+            [garment_size] => All
+            [appr_item_code] => PT-1
+            [appr_item_col_code] => BLUE
+            [size_dim] => 3*4
+            [uom] => Nos.
+            [itemized_qty] => 1000
+            [bom_intake] => 1.00000
+            [req_bom_qty] => 1000
+            [requirement_uom] => Nos.
+            [flag] => 1
+            [log] => 2025-08-20 16:33:11
+            [calc_bom_qty] => 2000
+        )
+
+    [4] => Array
+        (
+            [bom_2_req_id] => 101
+            [enquiry_id] => 219
+            [bom_article_id] => 0
+            [po_enq_ref] => PO-1
+            [combo] => COMBO-1
+            [component] => TOP
+            [color] => RED
+            [spec_code] => ;SSC-1
+            [item_desc] => Size Sticker
+            [blend] => 100
+            [content] => Cotton
+            [material] => 2 Ply.
+            [garment_size] => M
+            [appr_item_code] => SS-1
+            [appr_item_col_code] => RED
+            [size_dim] => 3*4
+            [uom] => Nos.
+            [itemized_qty] => 250
+            [bom_intake] => 1.00000
+            [req_bom_qty] => 250
+            [requirement_uom] => Nos.
+            [flag] => 1
+            [log] => 2025-08-20 16:33:11
+            [calc_bom_qty] => 500
+        )
+
+)
+Data1 for BOM 2: Array
+(
+    [0] => Array
+        (
+            [bom_2_req_consld_id] => 38
+            [enquiry_id] => 219
+            [excess_qty] => 5
+            [plan_bom_qty] => 525
+            [draft_consl_bom_qty] => 
+            [draft_excess_qty] => 
+            [draft_plan_bom_qty] => 
+            [request_id] => 392
+            [req_draft_status] => 0
+            [req_sent_status] => 1
+            [qa_req_status] => 0
+            [sitem_received_status] => 0
+            [flag] => 1
+            [log] => 2025-08-20 17:53:39
+        )
+
+    [1] => Array
+        (
+            [bom_2_req_consld_id] => 39
+            [enquiry_id] => 219
+            [excess_qty] => 5
+            [plan_bom_qty] => 525
+            [draft_consl_bom_qty] => 
+            [draft_excess_qty] => 
+            [draft_plan_bom_qty] => 
+            [request_id] => 392
+            [req_draft_status] => 0
+            [req_sent_status] => 1
+            [qa_req_status] => 0
+            [sitem_received_status] => 0
+            [flag] => 1
+            [log] => 2025-08-20 17:53:39
+        )
+
+    [2] => Array
+        (
+            [bom_2_req_consld_id] => 40
+            [enquiry_id] => 219
+            [excess_qty] => 5
+            [plan_bom_qty] => 525
+            [draft_consl_bom_qty] => 
+            [draft_excess_qty] => 
+            [draft_plan_bom_qty] => 
+            [request_id] => 392
+            [req_draft_status] => 0
+            [req_sent_status] => 1
+            [qa_req_status] => 0
+            [sitem_received_status] => 0
+            [flag] => 1
+            [log] => 2025-08-20 17:53:39
+        )
+
+    [3] => Array
+        (
+            [bom_2_req_consld_id] => 41
+            [enquiry_id] => 219
+            [excess_qty] => 5
+            [plan_bom_qty] => 525
+            [draft_consl_bom_qty] => 
+            [draft_excess_qty] => 
+            [draft_plan_bom_qty] => 
+            [request_id] => 0
+            [req_draft_status] => 0
+            [req_sent_status] => 0
+            [qa_req_status] => 0
+            [sitem_received_status] => 0
+            [flag] => 1
+            [log] => 2025-08-20 16:33:32
+        )
+
+    [4] => Array
+        (
+            [bom_2_req_consld_id] => 42
+            [enquiry_id] => 219
+            [excess_qty] => 5
+            [plan_bom_qty] => 2100
+            [draft_consl_bom_qty] => 
+            [draft_excess_qty] => 
+            [draft_plan_bom_qty] => 
+            [request_id] => 0
+            [req_draft_status] => 0
+            [req_sent_status] => 0
+            [qa_req_status] => 0
+            [sitem_received_status] => 0
+            [flag] => 1
+            [log] => 2025-08-20 16:33:32
+        )
+
+)
+Processed result for BOM 2: Array
+(
+    [0] => Array
+        (
+            [0] => edit
+            [1] => 38
+            [2] => 102
+            [3] => Barcode Tag
+            [4] => 100
+            [5] => Cotton
+            [6] => 2 Ply.
+            [7] => L
+            [8] => BT-1
+            [9] => BLUE
+            [10] => 3*5
+            [11] => Nos.
+            [12] => 250
+            [13] => 5
+            [14] => 525
+            [15] => Nos.
+        )
+
+    [1] => Array
+        (
+            [0] => edit
+            [1] => 39
+            [2] => 104
+            [3] => Carton Box
+            [4] => 100
+            [5] => Cotton
+            [6] => 2 Ply.
+            [7] => XXL
+            [8] => CB-1
+            [9] => RED
+            [10] => 7*2
+            [11] => Nos.
+            [12] => 250
+            [13] => 5
+            [14] => 525
+            [15] => Nos.
+        )
+
+    [2] => Array
+        (
+            [0] => edit
+            [1] => 40
+            [2] => 103
+            [3] => Poly Bag
+            [4] => 100
+            [5] => Cotton
+            [6] => 2 Ply.
+            [7] => XL
+            [8] => PB-1
+            [9] => GREEN
+            [10] => 5*6
+            [11] => Nos.
+            [12] => 250
+            [13] => 5
+            [14] => 525
+            [15] => Nos.
+        )
+
+    [3] => Array
+        (
+            [0] => edit
+            [1] => 41
+            [2] => 105
+            [3] => Price Tag
+            [4] => 100
+            [5] => Cotton
+            [6] => 3 Ply.
+            [7] => All
+            [8] => PT-1
+            [9] => BLUE
+            [10] => 3*4
+            [11] => Nos.
+            [12] => 1000
+            [13] => 5
+            [14] => 525
+            [15] => Nos.
+        )
+
+    [4] => Array
+        (
+            [0] => edit
+            [1] => 42
+            [2] => 101
+            [3] => Size Sticker
+            [4] => 100
+            [5] => Cotton
+            [6] => 2 Ply.
+            [7] => M
+            [8] => SS-1
+            [9] => RED
+            [10] => 3*4
+            [11] => Nos.
+            [12] => 250
+            [13] => 5
+            [14] => 2100
+            [15] => Nos.
+        )
+
+)
+Data for BOM 1: Array
+(
+    [0] => Array
+        (
+            [bom_1_req_id] => 46
+            [enquiry_id] => 219
+            [bom_article_id] => 0
+            [po_enq_ref] => PO-1
+            [combo] => COMBO-1
+            [component] => TOP
+            [color] => RED
+            [spec_code] => ;SSC-1
+            [item_desc] => Main Label
+            [blend] => 100
+            [content] => Cotton
+            [material] => 3 Ply
+            [garment_size] => All
+            [appr_item_code] => ML-1
+            [appr_item_col_code] => RED
+            [size_dim] => 3*5
+            [uom] => Cms.
+            [itemized_qty] => 1000
+            [bom_intake] => 1.00
+            [req_bom_qty] => 1000
+            [requirement_uom] => Nos.
+            [flag] => 1
+            [log] => 2025-08-20 10:00:56
+            [calc_bom_qty] => 2000
+        )
+
+    [1] => Array
+        (
+            [bom_1_req_id] => 48
+            [enquiry_id] => 219
+            [bom_article_id] => 0
+            [po_enq_ref] => PO-1
+            [combo] => COMBO-1
+            [component] => TOP
+            [color] => RED
+            [spec_code] => ;SSC-1
+            [item_desc] => Size Label
+            [blend] => 100
+            [content] => Cotton
+            [material] => 3 Ply
+            [garment_size] => L
+            [appr_item_code] => SL-2
+            [appr_item_col_code] => BLUE
+            [size_dim] => 2*8
+            [uom] => Cms.
+            [itemized_qty] => 250
+            [bom_intake] => 1.00
+            [req_bom_qty] => 250
+            [requirement_uom] => Nos.
+            [flag] => 1
+            [log] => 2025-08-20 10:00:56
+            [calc_bom_qty] => 500
+        )
+
+    [2] => Array
+        (
+            [bom_1_req_id] => 47
+            [enquiry_id] => 219
+            [bom_article_id] => 0
+            [po_enq_ref] => PO-1
+            [combo] => COMBO-1
+            [component] => TOP
+            [color] => RED
+            [spec_code] => ;SSC-1
+            [item_desc] => Size Label
+            [blend] => 100
+            [content] => Cotton
+            [material] => 3 Ply
+            [garment_size] => M
+            [appr_item_code] => SL-1
+            [appr_item_col_code] => BLUE
+            [size_dim] => 2*8
+            [uom] => Cms.
+            [itemized_qty] => 250
+            [bom_intake] => 1.00
+            [req_bom_qty] => 250
+            [requirement_uom] => Nos.
+            [flag] => 1
+            [log] => 2025-08-20 10:00:56
+            [calc_bom_qty] => 500
+        )
+
+    [3] => Array
+        (
+            [bom_1_req_id] => 49
+            [enquiry_id] => 219
+            [bom_article_id] => 0
+            [po_enq_ref] => PO-1
+            [combo] => COMBO-1
+            [component] => TOP
+            [color] => RED
+            [spec_code] => ;SSC-1
+            [item_desc] => Size Label
+            [blend] => 100
+            [content] => Cotton
+            [material] => 3 Ply
+            [garment_size] => XL
+            [appr_item_code] => SL-3
+            [appr_item_col_code] => BLUE
+            [size_dim] => 2*8
+            [uom] => Cms.
+            [itemized_qty] => 250
+            [bom_intake] => 1.00
+            [req_bom_qty] => 250
+            [requirement_uom] => Nos.
+            [flag] => 1
+            [log] => 2025-08-20 10:00:56
+            [calc_bom_qty] => 500
+        )
+
+    [4] => Array
+        (
+            [bom_1_req_id] => 50
+            [enquiry_id] => 219
+            [bom_article_id] => 0
+            [po_enq_ref] => PO-1
+            [combo] => COMBO-1
+            [component] => TOP
+            [color] => RED
+            [spec_code] => ;SSC-1
+            [item_desc] => Size Label
+            [blend] => 100
+            [content] => Cotton
+            [material] => 3 Ply
+            [garment_size] => XXL
+            [appr_item_code] => SL-4
+            [appr_item_col_code] => BLUE
+            [size_dim] => 2*8
+            [uom] => Cms.
+            [itemized_qty] => 250
+            [bom_intake] => 1.00
+            [req_bom_qty] => 250
+            [requirement_uom] => Nos.
+            [flag] => 1
+            [log] => 2025-08-20 10:00:56
+            [calc_bom_qty] => 500
+        )
+
+    [5] => Array
+        (
+            [bom_1_req_id] => 51
+            [enquiry_id] => 219
+            [bom_article_id] => 0
+            [po_enq_ref] => PO-1
+            [combo] => COMBO-1
+            [component] => TOP
+            [color] => RED
+            [spec_code] => ;SSC-1
+            [item_desc] => Wash Care Label
+            [blend] => 100
+            [content] => Cotton
+            [material] => 3 Ply
+            [garment_size] => All
+            [appr_item_code] => WCL-1
+            [appr_item_col_code] => WHITE
+            [size_dim] => 3*5
+            [uom] => Cms.
+            [itemized_qty] => 1000
+            [bom_intake] => 1.00
+            [req_bom_qty] => 1000
+            [requirement_uom] => Nos.
+            [flag] => 1
+            [log] => 2025-08-20 10:00:56
+            [calc_bom_qty] => 2000
+        )
+
+)
+Data1 for BOM 1: Array
+(
+    [0] => Array
+        (
+            [bom_1_req_consld_id] => 63
+            [enquiry_id] => 219
+            [excess_qty] => 5
+            [plan_bom_qty] => 2100
+            [draft_consl_bom_qty] => 
+            [draft_excess_qty] => 
+            [draft_plan_bom_qty] => 
+            [request_id] => 0
+            [req_draft_status] => 0
+            [req_sent_status] => 1
+            [qa_req_status] => 0
+            [sitem_received_status] => 0
+            [flag] => 1
+            [log] => 2025-08-20 13:01:54
+        )
+
+    [1] => Array
+        (
+            [bom_1_req_consld_id] => 64
+            [enquiry_id] => 219
+            [excess_qty] => 5
+            [plan_bom_qty] => 525
+            [draft_consl_bom_qty] => 
+            [draft_excess_qty] => 
+            [draft_plan_bom_qty] => 
+            [request_id] => 0
+            [req_draft_status] => 0
+            [req_sent_status] => 1
+            [qa_req_status] => 0
+            [sitem_received_status] => 0
+            [flag] => 1
+            [log] => 2025-08-20 13:01:54
+        )
+
+    [2] => Array
+        (
+            [bom_1_req_consld_id] => 65
+            [enquiry_id] => 219
+            [excess_qty] => 5
+            [plan_bom_qty] => 525
+            [draft_consl_bom_qty] => 
+            [draft_excess_qty] => 
+            [draft_plan_bom_qty] => 
+            [request_id] => 0
+            [req_draft_status] => 0
+            [req_sent_status] => 1
+            [qa_req_status] => 0
+            [sitem_received_status] => 0
+            [flag] => 1
+            [log] => 2025-08-20 13:01:54
+        )
+
+    [3] => Array
+        (
+            [bom_1_req_consld_id] => 66
+            [enquiry_id] => 219
+            [excess_qty] => 5
+            [plan_bom_qty] => 525
+            [draft_consl_bom_qty] => 
+            [draft_excess_qty] => 
+            [draft_plan_bom_qty] => 
+            [request_id] => 389
+            [req_draft_status] => 0
+            [req_sent_status] => 1
+            [qa_req_status] => 0
+            [sitem_received_status] => 0
+            [flag] => 1
+            [log] => 2025-08-20 10:03:55
+        )
+
+    [4] => Array
+        (
+            [bom_1_req_consld_id] => 67
+            [enquiry_id] => 219
+            [excess_qty] => 5
+            [plan_bom_qty] => 525
+            [draft_consl_bom_qty] => 
+            [draft_excess_qty] => 
+            [draft_plan_bom_qty] => 
+            [request_id] => 389
+            [req_draft_status] => 0
+            [req_sent_status] => 1
+            [qa_req_status] => 0
+            [sitem_received_status] => 0
+            [flag] => 1
+            [log] => 2025-08-20 10:03:55
+        )
+
+    [5] => Array
+        (
+            [bom_1_req_consld_id] => 68
+            [enquiry_id] => 219
+            [excess_qty] => 5
+            [plan_bom_qty] => 2100
+            [draft_consl_bom_qty] => 
+            [draft_excess_qty] => 
+            [draft_plan_bom_qty] => 
+            [request_id] => 389
+            [req_draft_status] => 0
+            [req_sent_status] => 1
+            [qa_req_status] => 0
+            [sitem_received_status] => 0
+            [flag] => 1
+            [log] => 2025-08-20 10:03:55
+        )
+
+)
+Processed result for BOM 1: Array
+(
+    [0] => Array
+        (
+            [0] => edit
+            [1] => 63
+            [2] => 46
+            [3] => Main Label
+            [4] => 100
+            [5] => Cotton
+            [6] => 3 Ply
+            [7] => All
+            [8] => ML-1
+            [9] => RED
+            [10] => 3*5
+            [11] => Cms.
+            [12] => 1000
+            [13] => 5
+            [14] => 2100
+            [15] => Nos.
+        )
+
+    [1] => Array
+        (
+            [0] => edit
+            [1] => 64
+            [2] => 48
+            [3] => Size Label
+            [4] => 100
+            [5] => Cotton
+            [6] => 3 Ply
+            [7] => L
+            [8] => SL-2
+            [9] => BLUE
+            [10] => 2*8
+            [11] => Cms.
+            [12] => 250
+            [13] => 5
+            [14] => 525
+            [15] => Nos.
+        )
+
+    [2] => Array
+        (
+            [0] => edit
+            [1] => 65
+            [2] => 47
+            [3] => Size Label
+            [4] => 100
+            [5] => Cotton
+            [6] => 3 Ply
+            [7] => M
+            [8] => SL-1
+            [9] => BLUE
+            [10] => 2*8
+            [11] => Cms.
+            [12] => 250
+            [13] => 5
+            [14] => 525
+            [15] => Nos.
+        )
+
+    [3] => Array
+        (
+            [0] => edit
+            [1] => 66
+            [2] => 49
+            [3] => Size Label
+            [4] => 100
+            [5] => Cotton
+            [6] => 3 Ply
+            [7] => XL
+            [8] => SL-3
+            [9] => BLUE
+            [10] => 2*8
+            [11] => Cms.
+            [12] => 250
+            [13] => 5
+            [14] => 525
+            [15] => Nos.
+        )
+
+    [4] => Array
+        (
+            [0] => edit
+            [1] => 67
+            [2] => 50
+            [3] => Size Label
+            [4] => 100
+            [5] => Cotton
+            [6] => 3 Ply
+            [7] => XXL
+            [8] => SL-4
+            [9] => BLUE
+            [10] => 2*8
+            [11] => Cms.
+            [12] => 250
+            [13] => 5
+            [14] => 525
+            [15] => Nos.
+        )
+
+    [5] => Array
+        (
+            [0] => edit
+            [1] => 68
+            [2] => 51
+            [3] => Wash Care Label
+            [4] => 100
+            [5] => Cotton
+            [6] => 3 Ply
+            [7] => All
+            [8] => WCL-1
+            [9] => WHITE
+            [10] => 3*5
+            [11] => Cms.
+            [12] => 1000
+            [13] => 5
+            [14] => 2100
+            [15] => Nos.
+        )
+
+)
